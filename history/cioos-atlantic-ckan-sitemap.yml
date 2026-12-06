@@ -1,7 +1,7 @@
 url: https://catalogue.cioosatlantic.ca/sitemap/sitemap-1.xml
-status: degraded
-code: 200
-responseTime: 7699
-lastUpdated: 2026-12-06T19:01:12.256Z
+status: down
+code: 502
+responseTime: 92
+lastUpdated: 2026-12-06T19:10:53.218Z
 startTime: 2022-10-27T20:32:52.000Z
 generator: Upptime <https://github.com/upptime/upptime>
