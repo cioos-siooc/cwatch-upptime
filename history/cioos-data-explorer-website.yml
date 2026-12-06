@@ -1,7 +1,7 @@
 url: https://explore.cioos.ca
-status: down
-code: 502
-responseTime: 219
-lastUpdated: 2026-12-06T21:34:26.346Z
+status: up
+code: 200
+responseTime: 100
+lastUpdated: 2026-12-06T21:51:37.475Z
 startTime: 2022-03-10T22:20:03.000Z
 generator: Upptime <https://github.com/upptime/upptime>
