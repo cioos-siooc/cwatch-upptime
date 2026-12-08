@@ -1,7 +1,7 @@
 url: https://catalogue.cioosatlantic.ca/
-status: up
+status: degraded
 code: 200
-responseTime: 308
-lastUpdated: 2026-12-07T23:09:27.167Z
+responseTime: 7470
+lastUpdated: 2026-12-08T01:14:10.770Z
 startTime: 2022-03-10T21:49:53.000Z
 generator: Upptime <https://github.com/upptime/upptime>
