@@ -49,17 +49,17 @@
     "url": "https://catalogue.cioos.ca/",
     "icon": "https://icons.duckduckgo.com/ip3/catalogue.cioos.ca.ico",
     "slug": "cioos-national-ckan",
-    "status": "down",
+    "status": "up",
     "uptime": "99.75%",
-    "uptimeDay": "99.81%",
-    "uptimeWeek": "99.79%",
-    "uptimeMonth": "99.79%",
+    "uptimeDay": "99.28%",
+    "uptimeWeek": "99.71%",
+    "uptimeMonth": "99.77%",
     "uptimeYear": "98.81%",
     "time": 4412,
-    "timeDay": 184,
-    "timeWeek": 765,
-    "timeMonth": 1263,
-    "timeYear": 4576,
+    "timeDay": 180,
+    "timeWeek": 719,
+    "timeMonth": 1239,
+    "timeYear": 4573,
     "dailyMinutesDown": {
       "2026-01-21": 463,
       "2026-01-22": 1151,
@@ -107,7 +107,7 @@
       "2026-11-30": 20,
       "2026-12-04": 10,
       "2026-12-06": 9,
-      "2026-12-08": 3
+      "2026-12-08": 10
     }
   },
   {
@@ -115,17 +115,17 @@
     "url": "https://catalogue.cioos.ca/sitemap/sitemap-1.xml",
     "icon": "https://icons.duckduckgo.com/ip3/catalogue.cioos.ca.ico",
     "slug": "cioos-national-ckan-sitemap",
-    "status": "down",
+    "status": "up",
     "uptime": "99.50%",
-    "uptimeDay": "99.81%",
-    "uptimeWeek": "98.99%",
-    "uptimeMonth": "99.10%",
+    "uptimeDay": "99.30%",
+    "uptimeWeek": "98.91%",
+    "uptimeMonth": "99.09%",
     "uptimeYear": "97.94%",
     "time": 4031,
-    "timeDay": 237,
-    "timeWeek": 8747,
-    "timeMonth": 5279,
-    "timeYear": 4012,
+    "timeDay": 238,
+    "timeWeek": 8454,
+    "timeMonth": 5207,
+    "timeYear": 4009,
     "dailyMinutesDown": {
       "2026-01-18": 1085,
       "2026-01-19": 481,
@@ -175,7 +175,7 @@
       "2026-12-02": 44,
       "2026-12-04": 46,
       "2026-12-06": 9,
-      "2026-12-08": 3
+      "2026-12-08": 10
     }
   },
   {
@@ -264,15 +264,15 @@
     "slug": "cioos-atlantic-ckan",
     "status": "down",
     "uptime": "99.94%",
-    "uptimeDay": "83.37%",
-    "uptimeWeek": "91.80%",
-    "uptimeMonth": "98.00%",
+    "uptimeDay": "82.88%",
+    "uptimeWeek": "91.70%",
+    "uptimeMonth": "97.98%",
     "uptimeYear": "99.71%",
     "time": 3459,
-    "timeDay": 5223,
+    "timeDay": 4986,
     "timeWeek": 5746,
     "timeMonth": 4503,
-    "timeYear": 3497,
+    "timeYear": 3498,
     "dailyMinutesDown": {
       "2026-10-15": 77,
       "2026-10-16": 180,
@@ -289,7 +289,7 @@
       "2026-12-05": 35,
       "2026-12-06": 236,
       "2026-12-07": 320,
-      "2026-12-08": 203
+      "2026-12-08": 213
     }
   },
   {
@@ -298,7 +298,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/catalogue.registry.cioosatlantic.ca.ico",
     "slug": "vitality-ckan",
     "status": "down",
-    "uptime": "62.40%",
+    "uptime": "62.39%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -309,7 +309,7 @@
     "timeMonth": 0,
     "timeYear": 571,
     "dailyMinutesDown": {
-      "2026-12-08": 1099,
+      "2026-12-08": 1109,
       "2026-12-07": 1440,
       "2026-12-06": 1440,
       "2026-12-05": 1440,
@@ -676,12 +676,12 @@
     "slug": "cioos-atlantic-ckan-sitemap",
     "status": "down",
     "uptime": "99.93%",
-    "uptimeDay": "84.64%",
-    "uptimeWeek": "91.95%",
-    "uptimeMonth": "98.03%",
-    "uptimeYear": "99.72%",
+    "uptimeDay": "84.10%",
+    "uptimeWeek": "91.85%",
+    "uptimeMonth": "98.00%",
+    "uptimeYear": "99.71%",
     "time": 3357,
-    "timeDay": 5889,
+    "timeDay": 5583,
     "timeWeek": 5440,
     "timeMonth": 4355,
     "timeYear": 3443,
@@ -702,7 +702,7 @@
       "2026-12-05": 69,
       "2026-12-06": 225,
       "2026-12-07": 305,
-      "2026-12-08": 180
+      "2026-12-08": 190
     }
   },
   {
@@ -712,9 +712,9 @@
     "slug": "cioos-atlantic-erddap",
     "status": "down",
     "uptime": "99.11%",
-    "uptimeDay": "89.53%",
-    "uptimeWeek": "98.50%",
-    "uptimeMonth": "99.63%",
+    "uptimeDay": "88.83%",
+    "uptimeWeek": "98.40%",
+    "uptimeMonth": "99.61%",
     "uptimeYear": "98.25%",
     "time": 461,
     "timeDay": 6543,
@@ -742,7 +742,7 @@
       "2026-08-29": 43,
       "2026-08-31": 37,
       "2026-11-18": 11,
-      "2026-12-08": 151
+      "2026-12-08": 161
     }
   },
   {
@@ -755,7 +755,7 @@
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "86.34%",
+    "uptimeYear": "86.33%",
     "time": 1342,
     "timeDay": 537,
     "timeWeek": 2806,
@@ -778,7 +778,7 @@
       "2026-05-25": 37,
       "2026-09-19": 7,
       "2026-09-21": 19,
-      "2026-12-08": 1100,
+      "2026-12-08": 1110,
       "2026-12-07": 1440,
       "2026-12-06": 1440,
       "2026-12-05": 1440,
@@ -888,9 +888,9 @@
     "slug": "st-lawrence-global-observatory-ckan-sitemap",
     "status": "up",
     "uptime": "76.58%",
-    "uptimeDay": "92.35%",
-    "uptimeWeek": "13.19%",
-    "uptimeMonth": "4.42%",
+    "uptimeDay": "93.04%",
+    "uptimeWeek": "13.29%",
+    "uptimeMonth": "4.44%",
     "uptimeYear": "30.02%",
     "time": 2956,
     "timeDay": 138,
@@ -1425,7 +1425,7 @@
     "uptime": "99.39%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "85.77%",
+    "uptimeMonth": "85.79%",
     "uptimeYear": "97.08%",
     "time": 5702,
     "timeDay": 159,
@@ -1465,7 +1465,7 @@
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "18.84%",
+    "uptimeYear": "18.83%",
     "time": 5196,
     "timeDay": 81,
     "timeWeek": 3120,
@@ -1488,7 +1488,7 @@
       "2026-02-17": 349,
       "2026-02-18": 55,
       "2026-02-19": 1147,
-      "2026-12-08": 1101,
+      "2026-12-08": 1111,
       "2026-12-07": 1440,
       "2026-12-06": 1440,
       "2026-12-05": 1440,
@@ -1789,9 +1789,9 @@
     "slug": "cioos-pacific-erddap",
     "status": "down",
     "uptime": "99.46%",
-    "uptimeDay": "98.11%",
-    "uptimeWeek": "99.73%",
-    "uptimeMonth": "99.75%",
+    "uptimeDay": "97.42%",
+    "uptimeWeek": "99.63%",
+    "uptimeMonth": "99.72%",
     "uptimeYear": "97.82%",
     "time": 2019,
     "timeDay": 116,
@@ -1844,7 +1844,7 @@
       "2026-11-09": 71,
       "2026-11-20": 6,
       "2026-11-23": 7,
-      "2026-12-08": 27
+      "2026-12-08": 37
     }
   },
   {
@@ -1925,7 +1925,7 @@
       "2025-12-11": 1440,
       "2025-12-10": 1440,
       "2025-12-09": 1440,
-      "2026-12-08": 1102,
+      "2026-12-08": 1112,
       "2026-12-07": 1440,
       "2026-12-06": 1440,
       "2026-12-05": 1440,
@@ -2330,9 +2330,9 @@
     "slug": "cioos-pacific-erddap-dataset-dfo-meds-buoys",
     "status": "down",
     "uptime": "56.79%",
-    "uptimeDay": "98.19%",
-    "uptimeWeek": "99.74%",
-    "uptimeMonth": "99.67%",
+    "uptimeDay": "97.50%",
+    "uptimeWeek": "99.64%",
+    "uptimeMonth": "99.65%",
     "uptimeYear": "15.76%",
     "time": 5399,
     "timeDay": 187,
@@ -2662,7 +2662,7 @@
       "2026-11-19": 6,
       "2026-11-21": 13,
       "2026-11-23": 6,
-      "2026-12-08": 26
+      "2026-12-08": 36
     }
   },
   {
@@ -2672,9 +2672,9 @@
     "slug": "cioos-pacific-erddap-dataset-eccc-msc-buoys",
     "status": "down",
     "uptime": "97.00%",
-    "uptimeDay": "98.20%",
-    "uptimeWeek": "99.74%",
-    "uptimeMonth": "98.61%",
+    "uptimeDay": "97.51%",
+    "uptimeWeek": "99.64%",
+    "uptimeMonth": "98.59%",
     "uptimeYear": "88.36%",
     "time": 1836,
     "timeDay": 160,
@@ -2777,7 +2777,7 @@
       "2026-11-19": 6,
       "2026-11-21": 13,
       "2026-11-23": 6,
-      "2026-12-08": 26
+      "2026-12-08": 36
     }
   },
   {
