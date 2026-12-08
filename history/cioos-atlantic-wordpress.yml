@@ -1,7 +1,7 @@
 url: https://cioosatlantic.ca/
-status: up
-code: 200
-responseTime: 805
-lastUpdated: 2026-12-07T23:09:26.823Z
+status: degraded
+code: 522
+responseTime: 19684
+lastUpdated: 2026-12-08T15:45:00.647Z
 startTime: 2022-03-10T21:49:52.000Z
 generator: Upptime <https://github.com/upptime/upptime>
