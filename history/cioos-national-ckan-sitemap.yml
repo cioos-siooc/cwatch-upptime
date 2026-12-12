@@ -1,7 +1,7 @@
 url: https://catalogue.cioos.ca/sitemap/sitemap-1.xml
-status: up
+status: degraded
 code: 200
-responseTime: 2197
-lastUpdated: 2026-12-12T08:46:02.788Z
+responseTime: 8501
+lastUpdated: 2026-12-12T10:01:32.295Z
 startTime: 2022-10-27T20:32:50.000Z
 generator: Upptime <https://github.com/upptime/upptime>
