@@ -51,9 +51,9 @@
     "slug": "cioos-national-ckan",
     "status": "degraded",
     "uptime": "99.84%",
-    "uptimeDay": "83.46%",
-    "uptimeWeek": "93.32%",
-    "uptimeMonth": "98.28%",
+    "uptimeDay": "82.97%",
+    "uptimeWeek": "93.25%",
+    "uptimeMonth": "98.26%",
     "uptimeYear": "99.24%",
     "time": 4658,
     "timeDay": 5747,
@@ -106,7 +106,7 @@
       "2026-12-10": 174,
       "2026-12-11": 151,
       "2026-12-12": 97,
-      "2026-12-13": 231
+      "2026-12-13": 238
     }
   },
   {
@@ -116,10 +116,10 @@
     "slug": "cioos-national-ckan-sitemap",
     "status": "degraded",
     "uptime": "99.67%",
-    "uptimeDay": "86.47%",
-    "uptimeWeek": "93.44%",
-    "uptimeMonth": "97.82%",
-    "uptimeYear": "98.66%",
+    "uptimeDay": "85.98%",
+    "uptimeWeek": "93.37%",
+    "uptimeMonth": "97.80%",
+    "uptimeYear": "98.65%",
     "time": 4151,
     "timeDay": 6077,
     "timeWeek": 5411,
@@ -173,7 +173,7 @@
       "2026-12-10": 174,
       "2026-12-11": 139,
       "2026-12-12": 154,
-      "2026-12-13": 171
+      "2026-12-13": 178
     }
   },
   {
@@ -261,16 +261,16 @@
     "url": "https://catalogue.cioosatlantic.ca/",
     "icon": "https://icons.duckduckgo.com/ip3/catalogue.cioosatlantic.ca.ico",
     "slug": "cioos-atlantic-ckan",
-    "status": "degraded",
+    "status": "up",
     "uptime": "99.93%",
-    "uptimeDay": "67.89%",
-    "uptimeWeek": "85.96%",
-    "uptimeMonth": "96.36%",
+    "uptimeDay": "67.54%",
+    "uptimeWeek": "85.91%",
+    "uptimeMonth": "96.35%",
     "uptimeYear": "99.65%",
     "time": 3488,
-    "timeDay": 5333,
-    "timeWeek": 5553,
-    "timeMonth": 4761,
+    "timeDay": 5288,
+    "timeWeek": 5537,
+    "timeMonth": 4753,
     "timeYear": 3543,
     "dailyMinutesDown": {
       "2026-10-17": 15,
@@ -291,7 +291,7 @@
       "2026-12-10": 12,
       "2026-12-11": 15,
       "2026-12-12": 35,
-      "2026-12-13": 463
+      "2026-12-13": 468
     }
   },
   {
@@ -311,7 +311,7 @@
     "timeMonth": 0,
     "timeYear": 557,
     "dailyMinutesDown": {
-      "2026-12-13": 1039,
+      "2026-12-13": 1046,
       "2026-12-12": 1440,
       "2026-12-11": 1440,
       "2026-12-10": 1440,
@@ -681,19 +681,19 @@
     "url": "https://catalogue.cioosatlantic.ca/sitemap/sitemap-1.xml",
     "icon": "https://icons.duckduckgo.com/ip3/catalogue.cioosatlantic.ca.ico",
     "slug": "cioos-atlantic-ckan-sitemap",
-    "status": "up",
+    "status": "degraded",
     "uptime": "99.92%",
-    "uptimeDay": "65.60%",
-    "uptimeWeek": "86.41%",
+    "uptimeDay": "65.51%",
+    "uptimeWeek": "86.44%",
     "uptimeMonth": "96.41%",
     "uptimeYear": "99.67%",
-    "time": 3380,
-    "timeDay": 5385,
-    "timeWeek": 5417,
-    "timeMonth": 4605,
-    "timeYear": 3486,
+    "time": 3381,
+    "timeDay": 5478,
+    "timeWeek": 5419,
+    "timeMonth": 4629,
+    "timeYear": 3488,
     "dailyMinutesDown": {
-      "2026-10-18": 104,
+      "2026-10-18": 89,
       "2026-10-19": 60,
       "2026-10-20": 12,
       "2026-10-28": 14,
@@ -710,7 +710,7 @@
       "2026-12-09": 127,
       "2026-12-10": 13,
       "2026-12-11": 22,
-      "2026-12-13": 497
+      "2026-12-13": 498
     }
   },
   {
@@ -785,7 +785,7 @@
       "2026-05-25": 37,
       "2026-09-19": 7,
       "2026-09-21": 19,
-      "2026-12-13": 1039,
+      "2026-12-13": 1046,
       "2026-12-12": 1440,
       "2026-12-11": 1440,
       "2026-12-10": 1440,
@@ -901,8 +901,8 @@
     "status": "up",
     "uptime": "76.65%",
     "uptimeDay": "100.00%",
-    "uptimeWeek": "84.02%",
-    "uptimeMonth": "20.71%",
+    "uptimeWeek": "84.09%",
+    "uptimeMonth": "20.73%",
     "uptimeYear": "30.02%",
     "time": 2914,
     "timeDay": 96,
@@ -1500,7 +1500,7 @@
       "2026-02-17": 349,
       "2026-02-18": 55,
       "2026-02-19": 1147,
-      "2026-12-13": 1040,
+      "2026-12-13": 1047,
       "2026-12-12": 1440,
       "2026-12-11": 1440,
       "2026-12-10": 1440,
@@ -1936,7 +1936,7 @@
       "2025-12-16": 1440,
       "2025-12-15": 1440,
       "2025-12-14": 1440,
-      "2026-12-13": 1041,
+      "2026-12-13": 1048,
       "2026-12-12": 1440,
       "2026-12-11": 1440,
       "2026-12-10": 1440,
