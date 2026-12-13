@@ -1,7 +1,7 @@
 url: https://catalogue.cioos.ca/
-status: up
+status: degraded
 code: 200
-responseTime: 312
-lastUpdated: 2026-12-12T23:09:26.237Z
+responseTime: 5180
+lastUpdated: 2026-12-13T03:35:07.291Z
 startTime: 2022-03-10T21:49:51.000Z
 generator: Upptime <https://github.com/upptime/upptime>
