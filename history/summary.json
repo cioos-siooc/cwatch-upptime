@@ -51,9 +51,9 @@
     "slug": "cioos-national-ckan",
     "status": "degraded",
     "uptime": "99.84%",
-    "uptimeDay": "66.58%",
-    "uptimeWeek": "90.92%",
-    "uptimeMonth": "97.71%",
+    "uptimeDay": "66.14%",
+    "uptimeWeek": "90.86%",
+    "uptimeMonth": "97.69%",
     "uptimeYear": "99.23%",
     "time": 4681,
     "timeDay": 6571,
@@ -103,7 +103,7 @@
       "2026-12-10": 174,
       "2026-12-11": 151,
       "2026-12-12": 97,
-      "2026-12-13": 482
+      "2026-12-13": 488
     }
   },
   {
@@ -112,10 +112,10 @@
     "icon": "https://icons.duckduckgo.com/ip3/catalogue.cioos.ca.ico",
     "slug": "cioos-national-ckan-sitemap",
     "status": "degraded",
-    "uptime": "99.70%",
-    "uptimeDay": "71.72%",
-    "uptimeWeek": "91.22%",
-    "uptimeMonth": "97.29%",
+    "uptime": "99.69%",
+    "uptimeDay": "71.28%",
+    "uptimeWeek": "91.15%",
+    "uptimeMonth": "97.27%",
     "uptimeYear": "98.74%",
     "time": 4192,
     "timeDay": 7134,
@@ -168,7 +168,7 @@
       "2026-12-10": 174,
       "2026-12-11": 139,
       "2026-12-12": 154,
-      "2026-12-13": 403
+      "2026-12-13": 409
     }
   },
   {
@@ -258,10 +258,10 @@
     "slug": "cioos-atlantic-ckan",
     "status": "degraded",
     "uptime": "99.93%",
-    "uptimeDay": "60.06%",
-    "uptimeWeek": "86.25%",
-    "uptimeMonth": "96.10%",
-    "uptimeYear": "99.66%",
+    "uptimeDay": "59.61%",
+    "uptimeWeek": "86.19%",
+    "uptimeMonth": "96.09%",
+    "uptimeYear": "99.65%",
     "time": 3511,
     "timeDay": 5416,
     "timeWeek": 5253,
@@ -284,7 +284,7 @@
       "2026-12-10": 12,
       "2026-12-11": 15,
       "2026-12-12": 35,
-      "2026-12-13": 576
+      "2026-12-13": 582
     }
   },
   {
@@ -304,7 +304,7 @@
     "timeMonth": 0,
     "timeYear": 557,
     "dailyMinutesDown": {
-      "2026-12-13": 1318,
+      "2026-12-13": 1324,
       "2026-12-12": 1440,
       "2026-12-11": 1440,
       "2026-12-10": 1440,
@@ -674,15 +674,15 @@
     "url": "https://catalogue.cioosatlantic.ca/sitemap/sitemap-1.xml",
     "icon": "https://icons.duckduckgo.com/ip3/catalogue.cioosatlantic.ca.ico",
     "slug": "cioos-atlantic-ckan-sitemap",
-    "status": "degraded",
+    "status": "up",
     "uptime": "99.92%",
-    "uptimeDay": "56.32%",
-    "uptimeWeek": "86.57%",
-    "uptimeMonth": "96.11%",
+    "uptimeDay": "55.97%",
+    "uptimeWeek": "86.52%",
+    "uptimeMonth": "96.10%",
     "uptimeYear": "99.66%",
-    "time": 3411,
-    "timeDay": 5489,
-    "timeWeek": 5421,
+    "time": 3412,
+    "timeDay": 5476,
+    "timeWeek": 5416,
     "timeMonth": 4712,
     "timeYear": 3504,
     "dailyMinutesDown": {
@@ -702,7 +702,7 @@
       "2026-12-09": 127,
       "2026-12-10": 13,
       "2026-12-11": 22,
-      "2026-12-13": 631
+      "2026-12-13": 636
     }
   },
   {
@@ -754,7 +754,7 @@
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "84.93%",
+    "uptimeYear": "84.92%",
     "time": 1343,
     "timeDay": 485,
     "timeWeek": 2634,
@@ -777,7 +777,7 @@
       "2026-05-25": 37,
       "2026-09-19": 7,
       "2026-09-21": 19,
-      "2026-12-13": 1318,
+      "2026-12-13": 1325,
       "2026-12-12": 1440,
       "2026-12-11": 1440,
       "2026-12-10": 1440,
@@ -893,8 +893,8 @@
     "status": "up",
     "uptime": "76.66%",
     "uptimeDay": "100.00%",
-    "uptimeWeek": "86.79%",
-    "uptimeMonth": "21.35%",
+    "uptimeWeek": "86.85%",
+    "uptimeMonth": "21.37%",
     "uptimeYear": "30.02%",
     "time": 2914,
     "timeDay": 96,
@@ -1492,7 +1492,7 @@
       "2026-02-17": 349,
       "2026-02-18": 55,
       "2026-02-19": 1147,
-      "2026-12-13": 1319,
+      "2026-12-13": 1326,
       "2026-12-12": 1440,
       "2026-12-11": 1440,
       "2026-12-10": 1440,
@@ -1928,7 +1928,7 @@
       "2025-12-16": 1440,
       "2025-12-15": 1440,
       "2025-12-14": 1440,
-      "2026-12-13": 1320,
+      "2026-12-13": 1326,
       "2026-12-12": 1440,
       "2026-12-11": 1440,
       "2026-12-10": 1440,
