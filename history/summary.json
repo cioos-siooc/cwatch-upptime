@@ -51,9 +51,9 @@
     "slug": "cioos-national-ckan",
     "status": "degraded",
     "uptime": "99.83%",
-    "uptimeDay": "93.13%",
-    "uptimeWeek": "94.70%",
-    "uptimeMonth": "98.60%",
+    "uptimeDay": "92.71%",
+    "uptimeWeek": "94.64%",
+    "uptimeMonth": "98.58%",
     "uptimeYear": "99.20%",
     "time": 4648,
     "timeDay": 5597,
@@ -107,7 +107,7 @@
       "2026-12-10": 174,
       "2026-12-11": 151,
       "2026-12-12": 97,
-      "2026-12-13": 92
+      "2026-12-13": 98
     }
   },
   {
@@ -115,17 +115,17 @@
     "url": "https://catalogue.cioos.ca/sitemap/sitemap-1.xml",
     "icon": "https://icons.duckduckgo.com/ip3/catalogue.cioos.ca.ico",
     "slug": "cioos-national-ckan-sitemap",
-    "status": "degraded",
+    "status": "up",
     "uptime": "99.68%",
-    "uptimeDay": "95.19%",
-    "uptimeWeek": "94.68%",
-    "uptimeMonth": "98.10%",
+    "uptimeDay": "94.94%",
+    "uptimeWeek": "94.65%",
+    "uptimeMonth": "98.09%",
     "uptimeYear": "98.66%",
-    "time": 4129,
-    "timeDay": 5389,
-    "timeWeek": 5147,
-    "timeMonth": 5527,
-    "timeYear": 4100,
+    "time": 4131,
+    "timeDay": 5267,
+    "timeWeek": 5114,
+    "timeMonth": 5507,
+    "timeYear": 4099,
     "dailyMinutesDown": {
       "2026-01-25": 113,
       "2026-01-26": 660,
@@ -174,7 +174,7 @@
       "2026-12-10": 174,
       "2026-12-11": 139,
       "2026-12-12": 154,
-      "2026-12-13": 45
+      "2026-12-13": 49
     }
   },
   {
@@ -264,9 +264,9 @@
     "slug": "cioos-atlantic-ckan",
     "status": "degraded",
     "uptime": "99.93%",
-    "uptimeDay": "69.51%",
-    "uptimeWeek": "86.19%",
-    "uptimeMonth": "96.41%",
+    "uptimeDay": "69.10%",
+    "uptimeWeek": "86.13%",
+    "uptimeMonth": "96.40%",
     "uptimeYear": "99.65%",
     "time": 3483,
     "timeDay": 5234,
@@ -292,7 +292,7 @@
       "2026-12-10": 12,
       "2026-12-11": 15,
       "2026-12-12": 35,
-      "2026-12-13": 439
+      "2026-12-13": 445
     }
   },
   {
@@ -312,7 +312,7 @@
     "timeMonth": 0,
     "timeYear": 557,
     "dailyMinutesDown": {
-      "2026-12-13": 893,
+      "2026-12-13": 899,
       "2026-12-12": 1440,
       "2026-12-11": 1440,
       "2026-12-10": 1440,
@@ -684,9 +684,9 @@
     "slug": "cioos-atlantic-ckan-sitemap",
     "status": "degraded",
     "uptime": "99.92%",
-    "uptimeDay": "66.86%",
-    "uptimeWeek": "86.59%",
-    "uptimeMonth": "96.46%",
+    "uptimeDay": "66.46%",
+    "uptimeWeek": "86.53%",
+    "uptimeMonth": "96.44%",
     "uptimeYear": "99.67%",
     "time": 3378,
     "timeDay": 5507,
@@ -711,7 +711,7 @@
       "2026-12-09": 127,
       "2026-12-10": 13,
       "2026-12-11": 22,
-      "2026-12-13": 479
+      "2026-12-13": 484
     }
   },
   {
@@ -786,7 +786,7 @@
       "2026-05-25": 37,
       "2026-09-19": 7,
       "2026-09-21": 19,
-      "2026-12-13": 893,
+      "2026-12-13": 899,
       "2026-12-12": 1440,
       "2026-12-11": 1440,
       "2026-12-10": 1440,
@@ -902,8 +902,8 @@
     "status": "up",
     "uptime": "76.65%",
     "uptimeDay": "100.00%",
-    "uptimeWeek": "82.57%",
-    "uptimeMonth": "20.38%",
+    "uptimeWeek": "82.63%",
+    "uptimeMonth": "20.39%",
     "uptimeYear": "30.02%",
     "time": 2914,
     "timeDay": 96,
@@ -1478,7 +1478,7 @@
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "17.51%",
+    "uptimeYear": "17.50%",
     "time": 5148,
     "timeDay": 400,
     "timeWeek": 279,
@@ -1501,7 +1501,7 @@
       "2026-02-17": 349,
       "2026-02-18": 55,
       "2026-02-19": 1147,
-      "2026-12-13": 894,
+      "2026-12-13": 900,
       "2026-12-12": 1440,
       "2026-12-11": 1440,
       "2026-12-10": 1440,
@@ -1937,7 +1937,7 @@
       "2025-12-16": 1440,
       "2025-12-15": 1440,
       "2025-12-14": 1440,
-      "2026-12-13": 895,
+      "2026-12-13": 900,
       "2026-12-12": 1440,
       "2026-12-11": 1440,
       "2026-12-10": 1440,
