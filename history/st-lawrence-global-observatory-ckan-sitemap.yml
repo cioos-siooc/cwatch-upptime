@@ -1,7 +1,7 @@
 url: https://catalogue.ogsl.ca/sitemap/sitemap-1.xml
-status: up
+status: degraded
 code: 200
-responseTime: 75
-lastUpdated: 2026-12-16T23:08:06.887Z
+responseTime: 11002
+lastUpdated: 2026-12-17T05:37:18.200Z
 startTime: 2022-10-27T20:32:55.000Z
 generator: Upptime <https://github.com/upptime/upptime>
