@@ -1,7 +1,7 @@
 url: https://catalogue.ogsl.ca/en/
-status: up
-code: 200
-responseTime: 318
-lastUpdated: 2026-12-18T23:07:48.955Z
+status: down
+code: 503
+responseTime: 149
+lastUpdated: 2026-12-19T19:45:34.765Z
 startTime: 2022-03-10T21:49:55.000Z
 generator: Upptime <https://github.com/upptime/upptime>
