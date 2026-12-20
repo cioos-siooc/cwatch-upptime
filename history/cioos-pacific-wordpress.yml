@@ -1,7 +1,7 @@
 url: https://cioospacific.ca
-status: up
-code: 200
-responseTime: 413
-lastUpdated: 2026-12-19T23:08:11.192Z
+status: degraded
+code: 522
+responseTime: 19296
+lastUpdated: 2026-12-20T19:58:54.174Z
 startTime: 2022-03-10T21:37:06.000Z
 generator: Upptime <https://github.com/upptime/upptime>
