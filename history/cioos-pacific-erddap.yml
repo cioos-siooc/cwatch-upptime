@@ -1,7 +1,7 @@
 url: https://data.cioospacific.ca/erddap/index.html
-status: degraded
+status: up
 code: 200
-responseTime: 18343
-lastUpdated: 2026-12-21T19:17:55.019Z
+responseTime: 333
+lastUpdated: 2026-12-21T19:25:21.953Z
 startTime: 2022-03-10T21:37:09.000Z
 generator: Upptime <https://github.com/upptime/upptime>
