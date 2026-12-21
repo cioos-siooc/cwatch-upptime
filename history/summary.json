@@ -297,7 +297,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-21": 960,
+      "2026-12-21": 974,
       "2026-12-20": 1440,
       "2026-12-19": 1440,
       "2026-12-18": 1440,
@@ -699,17 +699,17 @@
     "url": "https://cioosatlantic.ca/erddap/index.html",
     "icon": "https://icons.duckduckgo.com/ip3/cioosatlantic.ca.ico",
     "slug": "cioos-atlantic-erddap",
-    "status": "down",
+    "status": "up",
     "uptime": "99.13%",
-    "uptimeDay": "98.84%",
-    "uptimeWeek": "99.40%",
-    "uptimeMonth": "99.43%",
+    "uptimeDay": "98.63%",
+    "uptimeWeek": "99.37%",
+    "uptimeMonth": "99.42%",
     "uptimeYear": "98.24%",
-    "time": 551,
-    "timeDay": 3618,
-    "timeWeek": 3162,
-    "timeMonth": 1740,
-    "timeYear": 598,
+    "time": 550,
+    "timeDay": 2741,
+    "timeWeek": 2993,
+    "timeMonth": 1705,
+    "timeYear": 597,
     "dailyMinutesDown": {
       "2026-01-03": 261,
       "2026-01-12": 34,
@@ -733,7 +733,7 @@
       "2026-12-08": 189,
       "2026-12-18": 35,
       "2026-12-19": 9,
-      "2026-12-21": 17
+      "2026-12-21": 20
     }
   },
   {
@@ -769,7 +769,7 @@
       "2026-05-25": 37,
       "2026-09-19": 7,
       "2026-09-21": 19,
-      "2026-12-21": 960,
+      "2026-12-21": 974,
       "2026-12-20": 1440,
       "2026-12-19": 1440,
       "2026-12-18": 1440,
@@ -896,7 +896,7 @@
     "uptime": "76.85%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "97.08%",
-    "uptimeMonth": "46.16%",
+    "uptimeMonth": "46.19%",
     "uptimeYear": "30.14%",
     "time": 2881,
     "timeDay": 158,
@@ -1501,7 +1501,7 @@
       "2026-02-17": 349,
       "2026-02-18": 55,
       "2026-02-19": 1147,
-      "2026-12-21": 961,
+      "2026-12-21": 975,
       "2026-12-20": 1440,
       "2026-12-19": 1440,
       "2026-12-18": 1440,
@@ -1941,7 +1941,7 @@
     "timeMonth": 0,
     "timeYear": 446,
     "dailyMinutesDown": {
-      "2026-12-21": 962,
+      "2026-12-21": 976,
       "2026-12-20": 1440,
       "2026-12-19": 1440,
       "2026-12-18": 1440,
@@ -2855,10 +2855,10 @@
     "icon": "https://icons.duckduckgo.com/ip3/erddap.amundsenscience.com.ico",
     "slug": "amundsen-science-erddap",
     "status": "down",
-    "uptime": "98.36%",
-    "uptimeDay": "98.05%",
-    "uptimeWeek": "99.72%",
-    "uptimeMonth": "99.94%",
+    "uptime": "98.35%",
+    "uptimeDay": "97.07%",
+    "uptimeWeek": "99.58%",
+    "uptimeMonth": "99.90%",
     "uptimeYear": "98.34%",
     "time": 493,
     "timeDay": 513,
@@ -2880,7 +2880,7 @@
       "2026-10-22": 756,
       "2026-10-23": 209,
       "2026-10-26": 52,
-      "2026-12-21": 28
+      "2026-12-21": 42
     }
   }
 ]
