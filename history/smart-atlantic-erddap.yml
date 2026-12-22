@@ -1,7 +1,7 @@
 url: https://www.smartatlantic.ca/erddap/index.html
-status: degraded
+status: up
 code: 200
-responseTime: 5899
-lastUpdated: 2026-12-22T09:27:34.247Z
+responseTime: 412
+lastUpdated: 2026-12-22T09:41:33.307Z
 startTime: 2022-06-23T20:23:35.000Z
 generator: Upptime <https://github.com/upptime/upptime>
