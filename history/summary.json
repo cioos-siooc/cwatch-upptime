@@ -294,7 +294,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-23": 1398,
+      "2026-12-23": 1411,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
       "2026-12-20": 1440,
@@ -767,7 +767,7 @@
       "2026-05-25": 37,
       "2026-09-19": 7,
       "2026-09-21": 19,
-      "2026-12-23": 1398,
+      "2026-12-23": 1412,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
       "2026-12-20": 1440,
@@ -838,17 +838,17 @@
     "url": "https://catalogue.ogsl.ca/en/",
     "icon": "https://icons.duckduckgo.com/ip3/catalogue.ogsl.ca.ico",
     "slug": "st-lawrence-global-observatory-ckan",
-    "status": "down",
+    "status": "up",
     "uptime": "99.64%",
-    "uptimeDay": "99.22%",
-    "uptimeWeek": "97.15%",
+    "uptimeDay": "99.04%",
+    "uptimeWeek": "97.12%",
     "uptimeMonth": "94.85%",
     "uptimeYear": "98.27%",
     "time": 2967,
-    "timeDay": 176,
-    "timeWeek": 175,
-    "timeMonth": 4111,
-    "timeYear": 2963,
+    "timeDay": 147,
+    "timeWeek": 170,
+    "timeMonth": 4026,
+    "timeYear": 2961,
     "dailyMinutesDown": {
       "2026-07-05": 185,
       "2026-07-06": 604,
@@ -885,7 +885,7 @@
       "2026-12-07": 12,
       "2026-12-20": 22,
       "2026-12-19": 254,
-      "2026-12-23": 11
+      "2026-12-23": 14
     }
   },
   {
@@ -893,17 +893,17 @@
     "url": "https://catalogue.ogsl.ca/sitemap/sitemap-1.xml",
     "icon": "https://icons.duckduckgo.com/ip3/catalogue.ogsl.ca.ico",
     "slug": "st-lawrence-global-observatory-ckan-sitemap",
-    "status": "down",
+    "status": "up",
     "uptime": "76.95%",
-    "uptimeDay": "97.26%",
-    "uptimeWeek": "96.69%",
-    "uptimeMonth": "53.64%",
+    "uptimeDay": "97.08%",
+    "uptimeWeek": "96.66%",
+    "uptimeMonth": "53.67%",
     "uptimeYear": "30.39%",
-    "time": 2812,
-    "timeDay": 3264,
-    "timeWeek": 3701,
-    "timeMonth": 3967,
-    "timeYear": 2944,
+    "time": 2806,
+    "timeDay": 2984,
+    "timeWeek": 3560,
+    "timeMonth": 3905,
+    "timeYear": 2942,
     "dailyMinutesDown": {
       "2025-12-25": 36,
       "2025-12-26": 17,
@@ -1186,7 +1186,7 @@
       "2026-12-18": 8,
       "2026-12-20": 22,
       "2026-12-19": 254,
-      "2026-12-23": 39
+      "2026-12-23": 42
     }
   },
   {
@@ -1502,7 +1502,7 @@
       "2026-02-17": 349,
       "2026-02-18": 55,
       "2026-02-19": 1147,
-      "2026-12-23": 1399,
+      "2026-12-23": 1413,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
       "2026-12-20": 1440,
@@ -1946,7 +1946,7 @@
     "timeMonth": 0,
     "timeYear": 440,
     "dailyMinutesDown": {
-      "2026-12-23": 1400,
+      "2026-12-23": 1413,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
       "2026-12-20": 1440,
@@ -2865,9 +2865,9 @@
     "slug": "amundsen-science-erddap",
     "status": "down",
     "uptime": "98.23%",
-    "uptimeDay": "92.88%",
-    "uptimeWeek": "92.39%",
-    "uptimeMonth": "98.25%",
+    "uptimeDay": "91.93%",
+    "uptimeWeek": "92.26%",
+    "uptimeMonth": "98.22%",
     "uptimeYear": "98.20%",
     "time": 492,
     "timeDay": 0,
@@ -2891,7 +2891,7 @@
       "2026-10-26": 52,
       "2026-12-21": 112,
       "2026-12-22": 552,
-      "2026-12-23": 103
+      "2026-12-23": 116
     }
   }
 ]
