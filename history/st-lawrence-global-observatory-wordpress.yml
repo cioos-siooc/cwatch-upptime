@@ -1,7 +1,7 @@
 url: https://ogsl.ca/en/home-slgo/
-status: degraded
-code: 500
-responseTime: 6370
-lastUpdated: 2026-12-24T03:31:28.602Z
+status: down
+code: 404
+responseTime: 572
+lastUpdated: 2026-12-24T03:46:02.550Z
 startTime: 2022-03-10T21:49:55.000Z
 generator: Upptime <https://github.com/upptime/upptime>
